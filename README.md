@@ -1,2 +1,4 @@
 # osawere.com
-The official website of Anthony Osawere, AO.
+The official static website of Anthony Osawere, AO.
+
+- **Entry point:** `index.html` (zero-dependency static page)
